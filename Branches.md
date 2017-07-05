@@ -20,7 +20,7 @@
 ### develop_v26
 * currently used in Android SimplyE (develop)
 * up-to-date with readium 0.26
-* no additional changes need 
+* PR pending for URMS Module
 * to be determined if this actually needed anymore. 
 ```
 <dependency>
